@@ -1,0 +1,161 @@
+.placeholder {
+ font-style: inherit !important; 
+}
+
+.tribe-events-list .tribe-events-event-image {
+  float: left;
+ 
+  width: 50%;
+
+  margin: 0 3% 0 0; 
+}
+.tribe-events-list .type-tribe_events {
+  border-bottom: 0;
+  padding: 0;
+  position: relative;
+  margin: 0 0 40px;
+}
+.tribe-events-list .tribe-events-event-cost span {
+  font-weight: 700;
+  background: #333;
+  display: block;
+  color: #FFF;
+  border-radius: 333px;
+  padding: 26px 25px;
+  text-align: center;
+  line-height: 1.3;
+  font-style: normal;
+  text-overflow: ellipsis;
+  border:0;
+}
+.tribe-events-list .tribe-events-event-cost {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+}
+.tribe-events-day .tribe-events-day-time-slot .type-tribe_events {
+ margin-left:0;
+}
+.hfeed.vcalendar {  padding: 0;
+  list-style: none;}
+ .hfeed.vcalendar   .entry-title {
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  font-size: 14px;
+  margin: 0;
+  margin-bottom: 10px;
+}
+.tribe-events-widget-link a {  background: #333;   padding: 8px 15px;   margin-top: 10px;   color: #FFF;   border-radius: 3px;  text-transform: uppercase;   font-size: 12px;}
+  .post-details li p span.fa  {margin-right:10px;}
+  .single-tribe_events #tribe-events-footer li, .single-tribe_events #tribe-events-header li {
+  width: auto;
+}
+.single-tribe_events #tribe-events-footer li a, .single-tribe_events #tribe-events-header li  a{    color: #FFF; }   
+.single-tribe_events #tribe-events-footer li a span, .single-tribe_events #tribe-events-header li  a span{  margin:0 5px; }   
+  
+  #tribe-geo-results h2.tribe-events-page-title, h2.tribe-events-page-title {
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #FFF;
+  background: #333;
+  padding: 15px;
+}
+h2.tribe-events-page-title a {
+  color: #FEFEFE;
+}
+.tribe-events-list .type-tribe_events .btn {  background: #333;
+  padding: 8px 15px;
+  margin-top: 10px;
+  color: #FFF;
+  text-transform: uppercase;
+  font-size: 12px;}
+  .tribe-events-sub-nav  li a {  background-color: #21759B;
+    color: #FFF;
+  background-image: none;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 9px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  -webkit-border-radius: 3px;
+  border-radius: 3px;
+  border: 0;
+  line-height: normal;
+  cursor: pointer;
+  -webkit-box-shadow: none;
+  box-shadow: none;
+  text-decoration: none;
+  display: inline-block;
+  zoom: 1;
+  vertical-align: middle;
+  }
+  
+  .tribe-events-list .type-tribe_events h3 {  text-transform: uppercase;
+  margin-bottom: 20px;  margin-top: 0;}
+  
+  #tribe-events-footer .tribe-events-sub-nav.row {
+  margin-left: -15px;
+  margin-right: -15px;
+}
+  .tribe-events-list h2.tribe-events-page-title {
+  margin-bottom: 40px;
+}
+
+a.tribe-events-gcal, a.tribe-events-ical {float: left;   background-color: #333 !important;}
+  h1.event-single-title {
+  text-transform: uppercase;
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 25px;
+}
+  
+  .single-tribe_events .tribe-events-schedule .tribe-events-cost {
+  vertical-align: middle;
+  font-weight: 700;
+  background: #333;
+  display: block;
+  color: #FFF;
+  border-radius: 377px;
+  padding: 21px;
+  text-align: center;
+  line-height: 1.3;
+  font-style: normal;
+  text-overflow: ellipsis;
+  border: 0;
+  position: absolute;
+  top: 40px;
+  left: 40px;
+}
+
+h2.tribe-events-page-title a:focus, h2.tribe-events-page-title a:hover {
+ color: #fff; 
+  text-decoration: underline;
+}
+  
+  
+  #dgx-donate-container {
+  border: none;
+  padding: 24px;
+  margin: 30px 0 0;
+  background: #F8F8F8;
+  border-radius: 8px;
+}
+.dgx-donate-form-section select {
+  max-width: 200px;
+  padding: 5px;
+  border-radius: 4px;
+  margin: 10px;
+}
+  .dgx-donate-form-section input {
+  width: auto !important;
+    margin: 4px 10px !important;
+  background: none repeat scroll 0 0 #FFF;
+  border: 1px solid #CCC;
+  border-radius: 5px 5px 5px 5px;
+  font-family: sans-serif;
+  font-size: 13px;
+  padding: 4px !important;
+  vertical-align: middle;
+}

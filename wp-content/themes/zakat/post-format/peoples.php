@@ -1,0 +1,88 @@
+<?php
+/**
+ * The default template for displaying content
+ *
+ * Used for both single and index/archive/search.
+ *
+ * @package WordPress
+ * @subpackage Nine_zakat
+ * @since Nine zakat 1.0
+ */
+?>
+
+<article id="post-<?php the_ID(); ?>" <?php post_class(); ?>>
+	
+	
+	<div class="eventsItem">
+				<div class="eventInner row">
+				<?php if ( has_post_thumbnail() ) : ?>
+					<div class="col-lg-4 col-sm-5 eventImg">
+						<?php the_post_thumbnail(); ?>
+					</div>
+					<?php endif; ?>
+					<div class="col-lg-8 col-sm-7 description">
+						<h4 class="eventTitle"><a class="noteasing image-modal" href="<?php the_permalink() ?>"><?php the_title(); ?></a></h4>
+						<?php if(get_post_meta( get_the_ID(), 'rnr_disable_peoples', true )){ ?>				
+							<div class="event-container">
+								<div class="inner">
+									<div class="inner items">
+										<?php if(get_post_meta( get_the_ID(), 'rnr_stories_Position', true )){ 
+										echo '<p class="lead uppercase strong"> ' . __('Position : ', 'nine') . ' </p> '; 
+										echo '<p class="lead uppercase">'.get_post_meta( get_the_ID(), 'rnr_stories_Position', true ).'</p> '; 
+										} ?>
+									</div>
+									<div class="inner items">
+										<?php if(get_post_meta( get_the_ID(), 'rnr_stories_Telephone', true )){ 
+										echo '<p class="lead uppercase strong"> ' . __('Telephone : ', 'nine') . ' </p> '; 
+										echo '<p class="lead uppercase">'.get_post_meta( get_the_ID(), 'rnr_stories_Telephone', true ).'</p> '; 
+										} ?>
+									</div>
+									<div class="inner items">
+										<?php if(get_post_meta( get_the_ID(), 'rnr_stories_Fax', true )){ 
+										echo '<p class="lead uppercase strong"> ' . __('Fax : ', 'nine') . ' </p> '; 
+										echo '<p class="lead uppercase">'.get_post_meta( get_the_ID(), 'rnr_stories_Fax', true ).'</p> '; 
+										} ?>
+									</div>
+									<div class="inner items">
+									<?php if(get_post_meta( get_the_ID(), 'rnr_stories_mail', true )){ 
+										echo '<p class="lead uppercase strong">' . __('E-mail :', 'nine') . '</p> '; 
+										echo '<p class="lead uppercase">'.get_post_meta( get_the_ID(), 'rnr_stories_mail', true ).'</p> '; 
+										} ?>
+									</div>
+									
+									
+								</div>
+							</div>
+						 <?php } ?> 
+					</div>
+				</div>
+
+				<div class="entry-content">
+						<?php
+						/* translators: %s: Name of current post */
+						the_content( sprintf(
+							__( 'Continue reading %s', 'twentyfifteen' ),
+							the_title( '<span class="screen-reader-text">', '</span>', false )
+						) );
+
+						
+					?>
+				</div><!-- .entry-content -->
+					<!-- I got these buttons from simplesharebuttons.com -->
+					<div id="share-buttons">
+						
+							<a href="http://www.facebook.com/sharer.php?u=<?php echo get_permalink(); ?>" target="_blank"><img src="<?php echo get_template_directory_uri(); ?>/img/facebook.png" alt="Facebook" /></a>
+							<a href="http://twitter.com/share?url=<?php echo get_permalink(); ?>&text=Simple Share Buttons&hashtags=simplesharebuttons" target="_blank"><img src="<?php echo get_template_directory_uri(); ?>/img/twitter.png" alt="Twitter" /></a>
+							<a href="https://plus.google.com/share?url=<?php echo get_permalink(); ?>" target="_blank"><img src="<?php echo get_template_directory_uri(); ?>/img/google.png" alt="Google" /></a>
+							<a href="http://www.digg.com/submit?url=<?php echo get_permalink(); ?>" target="_blank"><img src="<?php echo get_template_directory_uri(); ?>/img/diggit.png" alt="Digg" /></a>
+							<a href="http://reddit.com/submit?url=<?php echo get_permalink(); ?>&title=Simple Share Buttons" target="_blank"><img src="<?php echo get_template_directory_uri(); ?>/img/reddit.png" alt="Reddit" /></a>
+							<a href="http://www.linkedin.com/shareArticle?mini=true&url=<?php echo get_permalink(); ?>" target="_blank"><img src="<?php echo get_template_directory_uri(); ?>/img/linkedin.png" alt="LinkedIn" /></a>
+							<a href="javascript:void((function()%7Bvar%20e=document.createElement('script');e.setAttribute('type','text/javascript');e.setAttribute('charset','UTF-8');e.setAttribute('src','http://assets.pinterest.com/js/pinmarklet.js?r='+Math.random()*99999999);document.body.appendChild(e)%7D)());"><img src="<?php echo get_template_directory_uri(); ?>/img/pinterest.png" alt="Pinterest" /></a>
+							<a href="http://www.stumbleupon.com/submit?url=<?php echo get_permalink(); ?>&title=Simple Share Buttons" target="_blank"><img src="<?php echo get_template_directory_uri(); ?>/img/stumbleupon.png" alt="StumbleUpon" /></a>
+							<a href="mailto:?Subject=Simple Share Buttons&Body=I%20saw%20this%20and%20thought%20of%20you!%20 <?php echo get_template_directory_uri(); ?>"><img src="<?php echo get_template_directory_uri(); ?>/img/email.png" alt="Email" /></a>
+					</div>
+
+			</div><!-- #end sidebar+ content -->
+
+
+</article><!-- #post-## -->
